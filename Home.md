@@ -7,5 +7,8 @@ Ground vehicle which can automatically skip barriers. Uses [Mavlink](https://en.
 1. Vitaliy Gorudko
 2. Andrei Pazniak
 
+## Wiki pages 
+* [[Used elements|Used-elements]]
+
 ## Links
 [Actel championship](http://actel.ru/news/itogi-pervogo-mezhdunarodnogo-konkursa-na-luchshuyu-studencheskuyu-rabotu-v-oblasti-programmirovaniya-sistem-na-kristalle-i-mikroshem-programmiruemoj-logiki)
